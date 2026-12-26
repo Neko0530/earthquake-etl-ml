@@ -1,0 +1,8 @@
+# generated when you run the project
+earthquakes.db
+earthquakes_map.png
+
+# python
+__pycache__/
+*.pyc
+.venv/
