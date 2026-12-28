@@ -4,9 +4,9 @@ A simple end-to-end project in **one file** (`main.py`):
 
 1. Get recent earthquakes from the **USGS API** (free, no key).
 2. Run three **simple machine-learning** models:
-   - **KMeans** (clustering) – groups the earthquakes into 5 regions by location.
-   - **Linear Regression** (prediction) – checks whether depth can predict magnitude.
-   - **Logistic Regression** (classification) – predicts light (<5.0) vs moderate (5.0+).
+   - **KMeans** (clustering): groups the earthquakes into 5 regions by location.
+   - **Linear Regression** (prediction): checks whether depth can predict magnitude.
+   - **Logistic Regression** (classification): predicts light (<5.0) vs moderate (5.0+).
 3. Save everything to a **SQLite** database on your PC (`earthquakes.db`).
 4. Run a few **SQL** queries and print the results.
 5. Draw a map of the earthquakes, coloured by cluster (`earthquakes_map.png`).
@@ -36,8 +36,8 @@ so it still runs.
 - **Logistic Regression (classification):** a *supervised* model. It splits the
   data into training and test sets, learns to label a quake as light or moderate
   from its depth and location, then reports **accuracy** on the test set (data it
-  never saw while training). The score is modest here — depth and location aren't
-  strong predictors of magnitude — which is again an honest result worth stating.
+  never saw while training). The score is modest here, because depth and location aren't
+  strong predictors of magnitude, which is again an honest result worth stating.
 
 ## Files
 
@@ -46,7 +46,7 @@ so it still runs.
 | `main.py` | the whole project |
 | `sample_feed.geojson` | backup data (used only if the API is unreachable) |
 | `requirements.txt` | the libraries needed |
-| `earthquakes.db` | created when you run it — open it with the VS Code SQLite extension |
+| `earthquakes.db` | created when you run it; open it with the VS Code SQLite extension |
 | `earthquakes_map.png` | created when you run it |
 
 Data from the U.S. Geological Survey (USGS).
